@@ -1,0 +1,16 @@
+body{   /*vybrání celou stránku jako cíl pro pravidla*/
+    background-color: lightgray;    /*nastavení barvyv pozadí na světle šedou*/
+    font-family: Arial, sans-serif;   /*nastavení písma na font Arial*/
+}
+h1{     /*vybírá nadpisy první úrovně jako cíl pro pravidla*/
+    color: darkblue;    /*nastavení barvy písma na tmavě modrou*/
+}
+h2{     /*vybírá nadpisy druhé úrovně jako cíl pro pravidla*/
+    color: darkgreen;   /*nastavení barvy písma na tmavě zelenou*/
+}
+p{      /*vybírá odstavce jako cíl pro pravidla*/
+    color: #333333;     /*nastavení barvy písma pomocí hexadecimálního kódu místo názvu barvy*/
+    font-size: 16px;      /*nastavení velikosti písma*/
+}
+
+
